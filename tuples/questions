@@ -1,0 +1,11 @@
+Python Tuples — 10 Practice Questions
+
+1. Create a tuple containing five network port numbers and print it.
+2. Create a tuple containing only one element and verify its data type using type().
+3. Access the first, third, and last elements of a tuple using positive and negative indexing.
+4. Given a tuple of ten elements, extract the first five and last three elements using slicing.
+5. Attempt to modify an element in a tuple and observe what error occurs.
+6. Combine two tuples and find the length of the resulting tuple.
+7. Given a tuple containing duplicate elements, use count() to count occurrences and index() to find the first occurrence of an element.
+8. Convert a tuple into a list, add a new element, and convert it back into a tuple.
+9. Use tuple unpacking to assign the IP address, port number, and protocol to separate variables.

@@ -1,0 +1,8 @@
+20 Python Dictionary Practice Questions
+1. Create a dictionary containing a person's name, age, and country.
+2. Access a dictionary value using its key.
+3. Add a new key-value pair to an existing dictionary.
+4. Update the value of an existing key.
+5. Remove a key-value pair using pop().
+6. Check whether a particular key exists in a dictionary.
+7. Retrieve a nonexistent key safely using get() with a default value.
