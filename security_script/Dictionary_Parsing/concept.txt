@@ -1,0 +1,12 @@
+as a cybersecuity analyst i might want to
+Check which IP addresses are accessing manually network.
+->Identify suspicious websites.
+->Read security log files.
+->Find repeated failed login attempts.
+->Compare suspicious files against known malware hashes.
+
+Doing these activities manually would be exhausting.
+
+Instead, you write a Python script.
+
+A script is simply a small program that automates a task

@@ -18,6 +18,6 @@ print(removed)                 # analyst
 print("age" in person)         # True
 print("Sam" in person)         # False (in checks keys, not values)
 
-# 7. Get safely
+# 7. Get safely,  without get if we try to access it will raise keyerror 
 print(person.get("email", "Not found"))   # Not found
 print(person)
